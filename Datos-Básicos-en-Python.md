@@ -20,6 +20,7 @@ Hola tabulacion 	mundo nueva linea
 #Y numeros-->numeros=[2,2,"Hola",-15,3.14]
 #Unas lista tiene y puede usar el METODO
 #llamado append que nos permite AÑADIR elementos el final de la lista
+**append**
 >>>numeros=[1,2,"Hola",-15,3.14]
 >>> numeros
 [1, 2, 'Hola', -15, 3.14]
