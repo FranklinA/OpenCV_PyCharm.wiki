@@ -24,4 +24,22 @@ Hola tabulacion 	mundo nueva linea
 >>>numeros=[1,2,"Hola",-15,3.14]
 >>> numeros
 [1, 2, 'Hola', -15, 3.14]
+
+#INDICES y SLICING en Python 
+#Slicing: Es una tecnica que soporta multiples índices.
+#Muy util para extraer porciones de otras cadenas
+#Funcion len(palabra) da salida a la longitud
+**len**
+>>>palabra="Python"
+>>>palabra[0]
+'P'
+
+#INDICES y SLICING se usan en las cadena de caracteres para suplir lo INMUTABLE 
+#palabra[0]="N" envia error pero palabra="N"+palabra[1:]
+#palabra='Nython'
+>>>palabra="Python"
+>>>palabra="N"+palabra[1:]
+>>> palabra
+'Nython'
+
 ```
