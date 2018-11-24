@@ -1,4 +1,14 @@
 | Datos Básicos en Python | Datos Básicos en Python | Datos Básicos en Python |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
-| Content Cell  | Content Cell  | Content Cell  |
+| ```python
+#Comentarios con #
+s = "Python syntax highlighting"
+print s
+```  | ```python
+s = "Python syntax highlighting"
+print s
+```  | ```python
+s = "Python syntax highlighting"
+print s
+```  |
