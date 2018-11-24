@@ -1,3 +1,11 @@
+- [x] DATOS: Numeros
+- [x] DATOS: Textos
+- [x] DATOS: Listas
+- [x] COLECCIONES: Tuplas
+- [x] COLECCIONES: Conjuntos
+- [x] COLECCIONES: Diccionarios
+- [ ] COLECCIONES: Pilas y Colas
+
 | - | Datos Básicos en Python | - |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
@@ -45,7 +53,3 @@ Hola tabulacion 	mundo nueva linea
 'Nython'
 
 ```
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
