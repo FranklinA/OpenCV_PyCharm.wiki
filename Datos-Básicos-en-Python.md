@@ -13,5 +13,5 @@
 #cadena de caracteres (Comillas simples o comillas dobles)
 # "Hola mundo" 'Hola mundo'
 >>>print(r"C:\nombre\directorio")
-C:\nombre\directorio 
+'C:\nombre\directorio'
 ```
