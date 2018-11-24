@@ -4,5 +4,14 @@
 | 3%2 |  |  |
 
 ```python 
-#Comentarios con # #El . (punto) esta ligado al decimal >>>3%2 1 
+#Comentarios con # 
+#El . (punto) esta ligado al decimal y % es la operación modulo
+>>>3%2 
+1 
+```
+```python 
+#cadena de caracteres (Comillas simples o comillas dobles)
+# "Hola mundo" 'Hola mundo'
+>>>print(r"C:\nombre\directorio")
+1 
 ```
