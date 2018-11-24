@@ -1,7 +1,8 @@
 | Datos Básicos en Python | Datos Básicos en Python | Datos Básicos en Python |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
-| ```python
+| 
+```python
 #Comentarios con #
 s = "Python syntax highlighting"
 print s
