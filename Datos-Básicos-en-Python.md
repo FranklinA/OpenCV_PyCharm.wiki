@@ -7,4 +7,5 @@
 #Comentarios con #
 #El . (punto) esta ligado al decimal
 >>>3%2
+1
 ```
