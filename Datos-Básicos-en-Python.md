@@ -18,7 +18,8 @@ Hola tabulacion 	mundo nueva linea
 
 #Listas NO son INMUTABLES: Significa que numeros[0]=2 
 #Y numeros-->numeros=[2,2,"Hola",-15,3.14]
-#Unas lista tiene y puede usar el Metodo llamado append que nos permite AÑADIR elementos el final de la lista
+#Unas lista tiene y puede usar el METODO
+#llamado append que nos permite AÑADIR elementos el final de la lista
 >>>numeros=[1,2,"Hola",-15,3.14]
 >>> numeros
 [1, 2, 'Hola', -15, 3.14]
