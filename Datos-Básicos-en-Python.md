@@ -1,7 +1,7 @@
 | - | Datos Básicos en Python | - |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
-| 3%2 | print("Hola mundo\n") print("Hola mundo\n") |  |
+| 3%2 | print("Hola \tmundo\n") |  |
         
 ```python 
 #Comentarios con # 
@@ -14,4 +14,6 @@
 # "Hola mundo" 'Hola mundo'
 >>>print(r"C:\nombre\directorio")
 'C:\nombre\directorio'
+>>>print("Hola \tmundo\n")
+Hola 	mundo
 ```
