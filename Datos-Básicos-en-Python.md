@@ -1,8 +1,8 @@
 | - | Datos Básicos en Python | - |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
-| 3%2 | print("Hola mundo\n") |  |
-        print("Hola mundo\n")
+| 3%2 | print("Hola mundo\n") print("Hola mundo\n") |  |
+        
 ```python 
 #Comentarios con # 
 #El . (punto) esta ligado al decimal y % es la operación modulo
