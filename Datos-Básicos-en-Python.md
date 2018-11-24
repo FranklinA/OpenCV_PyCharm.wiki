@@ -1,0 +1,1 @@
+|Datos Básicos en Python --> |Números|Textos|Listas|
