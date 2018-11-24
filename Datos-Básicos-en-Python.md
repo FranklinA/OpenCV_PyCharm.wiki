@@ -31,8 +31,8 @@ Hola tabulacion 	mundo nueva linea
 #Funcion len(palabra) da salida a la longitud
 **len**
 >>>palabra="Python"
->>>palabra[0]
-'P'
+>>> len(palabra)
+6
 
 #INDICES y SLICING se usan en las cadena de caracteres para suplir lo INMUTABLE 
 #palabra[0]="N" envia error pero palabra="N"+palabra[1:]
