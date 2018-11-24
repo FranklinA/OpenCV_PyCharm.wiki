@@ -1,6 +1,6 @@
 - [x] DATOS: Numeros-->
 - [x] DATOS: Textos-->
-- [x] DATOS: Listas-->Listas=[1,2,"Hola",-15,3.14]-->ListasAnidadas=[[1,2,3],[4,5,6],[7,8,9]]
+- [x] DATOS: Listas-->Listas=[1,2,"Hola",-15,3.14]-->ListasAnidadas=[[[1,2,3],[4,5,6],[7,8,9]]]
 - [x] COLECCIONES: Tuplas-->tupla=(1,[1,2,3],"Hola",-15,3.14)
 - [x] COLECCIONES: Conjuntos-->conjunto={1,2,3}
 - [x] COLECCIONES: Diccionarios-->diccionario={'Rafael':'1','Eduardo':'2','Maria':'3'}
