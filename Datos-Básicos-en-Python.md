@@ -6,5 +6,5 @@
 ```python
 #Comentarios con #
 #El . (punto) esta ligado al decimal
-3%2
+>>>3%2
 ```
