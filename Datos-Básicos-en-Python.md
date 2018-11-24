@@ -1,4 +1,4 @@
-| Datos Básicos en Python | Datos Básicos en Python | Datos Básicos en Python |
+| - | Datos Básicos en Python | - |
 | ------------- | ------------- | ------------- |
 | Números | Textos  | Listas  |
 | 
